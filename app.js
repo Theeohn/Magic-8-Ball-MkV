@@ -24,8 +24,9 @@
   G.flip = () => Pip.blitImage(G, 40, 11);
 
   // Everything is drawn at least 8px inside the buffer, clear of the rounded
-  // screen bezel.
-  const C = {
+  // screen bezel. The answer lists are held in `let` so Pip.remove can release
+  // them.
+  let C = {
     // Shared and Classic Answers
     ANSWERS: [
       'Yes',
@@ -183,14 +184,12 @@
 
   function clickStep() {
     'ram';
+    timer = undefined; // this timeout has fired
     click('CLICK');
     drawBall(rnd(9) - 4, rnd(9) - 4, -1);
     step++;
     if (step < 8) timer = setTimeout(clickStep, C.GAPS[step - 1]);
-    else {
-      timer = undefined;
-      finish();
-    }
+    else finish();
   }
 
   function shuffle() {
@@ -249,7 +248,7 @@
     Pip.removeListener('knob2', onKnob2);
     Pip.removeListener('torch', onTorch);
     Pip.audioStop();
-    G = cache = undefined;
+    G = C = cache = undefined;
     g.clear();
   };
 
