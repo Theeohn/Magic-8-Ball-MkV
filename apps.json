@@ -123,6 +123,112 @@
     "storageOptional": []
   },
   {
+    "id": "magic8ball",
+    "name": "Magic 8 Ball+",
+    "author": "@Theeohn",
+    "version": "1.0.1",
+    "description": "A classic and an updated Magic 8 Ball, all 20 original and plenty of new responses. Plus a few rare responses if you keep asking! Spin or press a wheel to get a new answer!",
+    "icon": "magic8ball/assets/magic8ball.png",
+    "previews": [],
+    "tags": "game,fun",
+    "type": "app",
+    "readme": "magic8ball/README.md",
+    "storage": [
+      {
+        "name": "USER/magic8ball.js",
+        "url": "magic8ball/app.min.js"
+      },
+      {
+        "name": "USER/MAGIC_8_BALL/title.bin",
+        "url": "magic8ball/assets/title.bin"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
+    "id": "mesmetron",
+    "name": "MESMETRON",
+    "author": "@Theeohn",
+    "version": "1.1.1",
+    "description": "Screensavers of all kinds rendered locally, no videos. Modular so you can make and add your own!",
+    "icon": "mesmetron/assets/mesmetron.png",
+    "previews": [],
+    "tags": "screensaver,fun",
+    "type": "app",
+    "readme": "mesmetron/README.md",
+    "storage": [
+      {
+        "name": "USER/mesmetron.js",
+        "url": "mesmetron/app.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/title.min.js",
+        "url": "mesmetron/assets/title.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/bouncer.min.js",
+        "url": "mesmetron/assets/bouncer.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/fireworks.min.js",
+        "url": "mesmetron/assets/fireworks.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/burst.min.js",
+        "url": "mesmetron/assets/burst.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/matrix.min.js",
+        "url": "mesmetron/assets/matrix.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/ribbon.min.js",
+        "url": "mesmetron/assets/ribbon.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/spiral.min.js",
+        "url": "mesmetron/assets/spiral.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/shapes.min.js",
+        "url": "mesmetron/assets/shapes.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/vortex.min.js",
+        "url": "mesmetron/assets/vortex.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/warp.min.js",
+        "url": "mesmetron/assets/warp.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/web.min.js",
+        "url": "mesmetron/assets/web.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/bombs.min.js",
+        "url": "mesmetron/assets/bombs.min.js"
+      },
+      {
+        "name": "USER/MESMETRON/title.bin",
+        "url": "mesmetron/assets/title.bin"
+      },
+      {
+        "name": "USER/MESMETRON/wild.wav",
+        "url": "mesmetron/assets/wild.wav"
+      },
+      {
+        "name": "USER/MESMETRON/rc.json",
+        "url": "mesmetron/assets/rc.json"
+      },
+      {
+        "name": "USER/MESMETRON/roach.json",
+        "url": "mesmetron/assets/roach.json"
+      }
+    ],
+    "storageOptional": []
+  },
+  {
     "id": "mtgtracker",
     "name": "MTG Life Counter",
     "author": "@tylerjbartlett",
